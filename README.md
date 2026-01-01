@@ -1,6 +1,6 @@
 # PrimeTradeAI - Full-Stack AI Protocol Management
 
-PrimeTradeAI is a production-grade MERN (MongoDB, Express, React, Node.js) application featuring a premium "Stock.ai" inspired aesthetic, robust security, and high-performance task management capabilities.
+PrimeTradeAI is a production-grade MERN (MongoDB, Express, React, Node.js) application featuring a premium "Stock.ai"(Figma Template) inspired aesthetic, robust security, and high-performance task management capabilities.
 
 ## 🚀 Quick Start
 
